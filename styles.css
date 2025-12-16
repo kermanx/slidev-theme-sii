@@ -1,0 +1,4 @@
+.slidev-layout {
+  @apply fixed inset-0;
+  background-color: white;
+}
